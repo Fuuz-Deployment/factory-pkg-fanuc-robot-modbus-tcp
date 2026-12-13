@@ -5,7 +5,7 @@ simulator (`modbus-fanuc-robot`), which is [Part 1, Factory Sim FANUC Robot (Mod
 
 A FANUC R-30iB Plus robot controller (SNPX, Modbus TCP) running pick-and-place. Robot status, UOP signals and alarms.
 
-The package adds 1 device, 6 device subscriptions, 3 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 4 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 6 device subscriptions, 3 data flows and 1 screen to 
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim FANUC Robot (Modbus TCP)@1.3.2.fuuz](Plant%20Sim%20FANUC%20Robot%20(Modbus%20TCP)@1.3.2.fuuz) from this repo.
+   [Plant Sim FANUC Robot (Modbus TCP)@1.3.3.fuuz](Plant%20Sim%20FANUC%20Robot%20(Modbus%20TCP)@1.3.3.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **FANUC Robot Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 6 device subscriptions, 3 data flows and 1 screen to 
 - Devices: simsRobotModbus
 - Screens: Plant Sim FANUC Robot Dashboard
 - Routes: FANUC Robot Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsRobotModbusLive
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsRobotModbusLive, simsRobotSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 6
 
-Version 1.3.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.3.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
